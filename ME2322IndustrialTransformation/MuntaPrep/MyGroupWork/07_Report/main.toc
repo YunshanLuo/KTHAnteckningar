@@ -1,0 +1,19 @@
+\contentsline {section}{\numberline {1}Introduction}{3}{}%
+\contentsline {section}{\numberline {2}Methods}{3}{}%
+\contentsline {paragraph}{Empirical data.}{3}{}%
+\contentsline {paragraph}{Theoretical approach.}{4}{}%
+\contentsline {section}{\numberline {3}Findings}{4}{}%
+\contentsline {paragraph}{Adoption begins with individuals, not with the organisation.}{4}{}%
+\contentsline {paragraph}{Perceived characteristics, not capability, drive adoption.}{4}{}%
+\contentsline {paragraph}{The general-purpose gap.}{4}{}%
+\contentsline {paragraph}{Institutional conditions lag behind adoption.}{4}{}%
+\contentsline {paragraph}{Summary.}{5}{}%
+\contentsline {section}{\numberline {4}Reflections on societal challenges and sustainability dilemmas}{5}{}%
+\contentsline {paragraph}{The sustainability assumption.}{5}{}%
+\contentsline {paragraph}{Burden shifting.}{5}{}%
+\contentsline {paragraph}{Uneven diffusion as an equity problem.}{5}{}%
+\contentsline {paragraph}{Reflexivity as a requirement.}{6}{}%
+\contentsline {section}{\numberline {A}Appendix}{6}{}%
+\contentsline {subsection}{\numberline {A.1}Case demarcation}{6}{}%
+\contentsline {subsection}{\numberline {A.2}Theoretical concepts applied}{7}{}%
+\contentsline {subsection}{\numberline {A.3}Data collection protocol}{7}{}%

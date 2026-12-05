@@ -1,0 +1,29 @@
+2019-01-14 #5
+
+A = M1[C];
+A += M2[C];
+if (B)
+    A += M1[C];
+else
+    A += M2[C];
+
+a) The value B is leaked and the conditional access whether A+=M1[C] or A+=M2[C] is executed
+b) Information leaks due to the fact that attacker can inspect what lines where evicted for example first in the secret dependent branching attacker can inspect if M2[C] was evicted or not after it been loaded into the cache line
+c) A = M1[C]; A+=M2[C]; A+=B*M1[C]+(1-B)*M2[C];
+d) No it cannot expose addtional information since the branching already exposes information speculative execution requires a reading gadget to expose addtional information
+
+==============================================================================================================================
+2024-12-17 #7
+int C = 0;
+if (D < 64) {
+    C += M[(D + A)/2];
+    C += M[C] + B;
+}
+A, B = secret
+M[i] = i is public, D is public and controlled by attacker
+Access driven attack model
+
+a) Since attacker know that M[i] = i 
+
+
+

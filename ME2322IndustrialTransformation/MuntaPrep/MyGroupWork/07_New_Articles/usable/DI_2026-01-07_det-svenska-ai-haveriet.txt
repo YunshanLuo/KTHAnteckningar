@@ -1,0 +1,32 @@
+Det svenska AI-haveriet
+Dagens industri (Debatt), publicerad 2026-01-07 13:01
+Av Robin Teigland (Chalmers), Pär Ågerfalk (Uppsala), Mikael Wiberg (Umeå)
+Källa: https://www.di.se/debatt/det-svenska-ai-haveriet/
+Hämtad: 2026-11-23 (webbupplaga)
+======================================================================
+
+Vi har en nationell digitaliseringsstrategi, men den är mer vision än verkstad: oklara mandat, ingen uppföljning, svag koordinering. Initiativ sprids över myndigheter och regioner. Andra bygger industriell kapacitet – vi fastnar i pilottester, juridisk reflexbroms och ett organisationsklimat där effektivitet luktar fusk, skriver tre professorer.
+
+Sverige älskar eftersnack. Vi inrättar program om digitaliseringens konsekvenser och skriver remissvar om risker. Men – det intressanta är inte vad AI kan leda till utan under vilka förutsättningar AI skapar värde här och nu. Andra bygger industriell kapacitet – vi fastnar i pilottester, juridisk reflexbroms och ett organisationsklimat där effektivitet luktar fusk. Sverige riskerar att bli importland för intelligens – värdet skapas och beskattas någon annanstans.
+
+En solskenshistoria: AI-användningen ökar bland svenska och internationella företag. Men samtidigt skalar bara en minoritet sina initiativ och ännu färre ser effekt på rörelseresultatet. Många varnar för en AI-bubbla. Vi sår, men skördar inte. Projekten stannar i pilotläge – med otydliga mål, svag styrning och bristande datakvalitet. Resultatet blir pilotteater istället för ombyggda processer. Vi pratar, testar, och workshoppar – men vi bygger inte in AI i kärnprocesserna.
+
+Förklaringen är inte bara teknik och budget. Det är kultur. Den svenska arbetsmoralen premierar noggrannhet och möda: arbete ska kosta. När AI kortar ledtider låter det suspekt – en genväg som hotar yrkesstolthet. Kombinera luthersk mödosamhetsnorm med teknologisk jantelag – ”tro inte att du är något; AI är bara ett knep för att slippa anstränga dig” – och AI-effektivisering får snabbt dåligt rykte. Bryt effektivitetsskammen – koppla effektivitet till kvalitet och värde.
+
+Konsensus är ofta en styrka. Men i frågor som rör exponentiell teknikutveckling blir ritualiserad förankring ett hinder. När varje pilot ska förankras i tre nivåer och två råd har världen redan gått vidare. Resultatet blir symbolisk styrning i stället för verkliga resultat.
+
+GDPR, upphandling och AI-förordningen är tänkta som spelregler, men blir i praktiken stoppklossar. Överförsiktig tolkning gör juridiken till reflexbroms: ”vi får nog inte”. När ledstänger saknar praktisk översättning blir de barriärer. Och ja, det går att göra rätt och göra.
+
+Vi har en nationell digitaliseringsstrategi, men den är mer vision än verkstad: oklara mandat, ingen uppföljning, svag koordinering. Initiativ sprids över myndigheter och regioner. Samtidigt saknas en verklig nationell AI-infrastruktur. Utan koll på centrala informationsobjekt, interoperabilitet och HPC/GPU-kapacitet lutar vi oss mot globala moln och tappar kontroll över kritiska data. Beräkningskraft, informationsmodeller och standarder är inte ”nice to have” – de är fundamentet.
+
+1. Kulturomställning före verktyg. Köp gärna AI-verktyg – men riv först gamla föreställningar. Bygg AI-centrerade kärnprocesser med tydliga värdehypoteser, mätetal och ägarskap. Sluta belöna pilotvolym; belöna omställning och faktisk AI-driven verksamhetsutveckling – och EBIT-effekt.
+
+2. Gör datadelning till infrastruktur. Etablera sektorsvisa datarum med gemensamma standarder, juridiska ramverk och kvalitetssäkring. Interoperabel data är inte en sidofråga – det är råvaran. Katalogisering, metadata och informationsmodeller är inte ”admin”, det är industriell logistik.
+
+3. Avdramatisera lagkrav. Skala upp regulatoriska sandlådor där företag och myndigheter kan testa, dokumentera och lära tillsammans. Gör IMY:s vägledningar praktiskt applicerbara och koppla dem till standardiserade arbetssätt.
+
+Mindre konsekvensretorik och förklaringssociologi, mer förutsättningsbygge och design i bruk – så undviker Sverige att bli importland för intelligens. Våga designa om med AI i kärnan. ”Move fast and break things” är ingen svensk paradgren – men om vi vågar röra oss fort och rättssäkert för att bryta gamla strukturer, slipper vi se rubriker om det svenska AI-haveriet.
+
+Robin Teigland, professor i digitalisering och strategi, Chalmers tekniska högskola
+Pär Ågerfalk, professor i informationssystem, Uppsala universitet
+Mikael Wiberg, professor i informatik, Umeå universitet
