@@ -1,0 +1,72 @@
+\documentclass[11pt,a4paper]{article}
+
+%% ------------------------------------------------------------------
+%% ME2322 HT26 - Group work report (INL1 Part 1)
+%% Theme 4: Adoption of large-language models
+%% Case: LLM adoption in Swedish public-sector knowledge work
+%%
+%% ------------------------------------------------------------------
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}          % Type 1 fonts: keeps PDF text selectable/searchable
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{harvard}          % authentic Harvard citation style
+\usepackage{graphicx}
+\usepackage{array}            % p{} column widths in tables
+\usepackage{url}
+\usepackage{float}
+
+\bibliographystyle{agsm}
+
+% emulate parskip behaviour without the missing package
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+
+% lightweight rules to replace booktabs
+\newcommand{\toprule}{\hline}
+\newcommand{\midrule}{\hline}
+\newcommand{\bottomrule}{\hline}
+
+% emulate caption package default spacing
+\setlength{\abovecaptionskip}{6pt}
+\setlength{\belowcaptionskip}{6pt}
+
+\title{\textbf{Adoption of Large Language Models in Swedish\\Public-Sector Knowledge Work}\\[0.4em]
+\large A diffusion-of-innovations perspective on a bounded case}
+% TODO: replace with real group member names
+\author{Timur Armak, Amanda Marchesini Ericsson, Adrian Ghiasi-Tari, Erik Hyslop, Yunshan Luo \\ \small ME2322 Industrial Transformation and Technological Innovation, HT26}
+\date{24 November 2026}
+
+\let\oldthebibliography\thebibliography
+\renewcommand{\thebibliography}[1]{\oldthebibliography{#1}\setlength{\itemsep}{0pt}}
+
+\begin{document}
+
+\maketitle
+
+
+\newpage
+\tableofcontents
+\newpage
+
+\section{Introduction}
+\input{sections/01_introduction}
+
+\section{Methods}
+\input{sections/02_methods}
+
+\section{Findings}
+\input{sections/03_findings}
+
+\section{Reflections on societal challenges and sustainability dilemmas}
+\input{sections/04_reflections}
+
+\appendix
+\section{Appendix}
+\input{sections/06_appendix}
+
+\newpage
+\bibliography{references}
+
+\end{document}
